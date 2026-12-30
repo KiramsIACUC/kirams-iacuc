@@ -20,11 +20,11 @@
 
 ## 1. 동물실험계획서 접수 일정 안내
 
-<div style="padding: 15px; border-left: 5px solid #0969da; background-color: #ddf4ff; border-radius: 4px; margin: 16px 0;">
+<blockquote style="padding: 15px; border-left: 5px solid #1a7f37; background-color: #dafbe1;">
   <strong>💡 NOTE</strong><br>
   * <b>접수 마감일: 27.01.15.(금)</b> (제출기간 01.09. ~ 01.15.)<br>
   * <b>제출 및 문의: 위원회 대표 이메일</b> (외부메일 받는사람에 IACUC로 입력하면 뜹니다)<br>
-</div>
+</blockquote>
 
 ### ❗ **접수 기한을 둔 운영에 대한 안내**
 * 홈페이지가 정상화 되기 전까지 모든 동물실험계획서 접수와 심사 과정이 '**위원회 공식 이메일**'을 통해 진행됩니다.
